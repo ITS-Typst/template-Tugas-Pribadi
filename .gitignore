@@ -1,0 +1,20 @@
+# Keluaran hasil compile Typst (reproducible dari main.typ, tidak perlu di-commit)
+/main.pdf
+/output.pdf
+/Tugas Minggu*.pdf
+/Tugas Mingguan*.pdf
+
+# Cache Typst
+.typst/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*.swo

@@ -1,0 +1,32 @@
+# Metadata tugas — edit file ini saja untuk menyesuaikan sampul.
+
+mata-kuliah: "DASAR PEMROGRAMAN (A)"
+tugas: "STRUKTUR KONTROL DAN PERULANGAN"
+
+dosen-pengampu:
+  - "Ir. Nama Dosen Pengampu, S.T., M.T."
+
+mahasiswa:
+  nama: "Nama Mahasiswa"
+  nrp: "5025XXXXXX"
+
+institusi:
+  departemen: "DEPARTEMEN TEKNIK INFORMATIKA"
+  fakultas: "FAKULTAS TEKNOLOGI ELEKTRO DAN INFORMATIKA CERDAS"
+  nama: "INSTITUT TEKNOLOGI SEPULUH NOPEMBER"
+  kota: "SURABAYA"
+  tahun-ajaran: "2025/2026"
+
+# Tanggal pernyataan orisinalitas — isi manual pas tugas benar-benar
+# selesai, bukan auto hari ini (biar gak ikut berubah tiap compile ulang).
+tanggal: "22 Desember 2026"
+
+# Opsional. Isi dari `git rev-parse --short HEAD`; kosongkan ("") kalau
+# tidak pakai git.
+commit: ""
+
+# Opsional. Isi HANYA kalau repo-nya public — commit di atas jadi link
+# yang beneran bisa diklik dan diverifikasi. Repo private/lokal, kosongkan:
+# link ke repo private tidak bisa diakses orang lain.
+# Contoh: "https://github.com/namamu/nama-repo"
+repo: ""
