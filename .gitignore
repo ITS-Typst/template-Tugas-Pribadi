@@ -1,8 +1,9 @@
 # Keluaran hasil compile Typst (reproducible dari main.typ, tidak perlu di-commit)
-/main.pdf
-/output.pdf
-/Tugas Minggu*.pdf
-/Tugas Mingguan*.pdf
+# Tanpa leading slash -> ketangkep di subfolder manapun (mis. references/), bukan cuma root.
+main.pdf
+output.pdf
+Tugas Minggu*.pdf
+Tugas Mingguan*.pdf
 
 # Cache Typst
 .typst/
